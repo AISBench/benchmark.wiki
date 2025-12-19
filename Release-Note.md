@@ -1,0 +1,1 @@
+Detail information about release
