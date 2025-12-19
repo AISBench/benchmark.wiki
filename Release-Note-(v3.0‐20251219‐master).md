@@ -77,7 +77,7 @@
 - CI/CD: Automated UT case execution for MR. ([Gitee #301](https://gitee.com/aisbench/benchmark/pulls/301))
 
 
-# Simple Chinese Version
+# 简体中文版：
 ## 🌟 亮点
 
 1. **架构重构**：对cli、models、inferencer、tasks组件进行了重构，支持快速接入新的测试基准。
