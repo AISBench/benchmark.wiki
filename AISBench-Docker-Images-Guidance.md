@@ -1,4 +1,4 @@
-# Simplified Chinese Version
+# English Version
 ## Preparations
 Ensure that Docker is installed and deployed on the server environment. If it is not installed, you can consult any AI assistant (e.g., ChatGPT) to learn how to install and deploy Docker in the current server environment.
 
