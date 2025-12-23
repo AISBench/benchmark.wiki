@@ -6,8 +6,20 @@
 
 ## 获取AISBench Docker 镜像
 AISBench测评工具的docker 镜像随[release](https://github.com/AISBench/benchmark/releases)发布，以[v3.0-20251219-master](https://github.com/AISBench/benchmark/releases/tag/v3.0-20251219-master)版本为例，和docker镜像相关的信息如下：
-```bash
 
+| name | arch | python version|offline resources|
+| ---- | ---- | ---- | ---- |
+|[v3.0-20251219-master_aarch64_py_310](https://github.com/orgs/AISBench/packages/container/aisbench_benchmark/617336188?tag=v3.0-20251219-master_aarch64_py_310)|aarch64|3.10| http://aisbench.obs.cn-north-4.myhuaweicloud.com/images/benchmark/github/aisbench_benchmark_v3.0-20251219-master_aarch64_py_310.tar.gz |
+|[v3.0-20251219-master_x86_64_py_310](https://github.com/orgs/AISBench/packages/container/aisbench_benchmark/617383194?tag=v3.0-20251219-master_x86_64_py_310)|x86_64|3.10| http://aisbench.obs.cn-north-4.myhuaweicloud.com/images/benchmark/github/ais_bench_benchmark_image_v3.0-20251219-master_x86_64_py_310.tar.gz |
+
+以tag为`v3.0-20251219-master_aarch64_py_310`的docker 镜像获取主要有两种方式;
+1. docker pull 命令拉取
+```bash
+docker pull ghcr.io/aisbench/aisbench_benchmark:v3.0-20251219-master_aarch64_py_310
 ```
 
+2. 从镜像打包文件中导入
+```bash
+wget 
+```bash
 
