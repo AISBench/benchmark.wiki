@@ -90,13 +90,15 @@ docker load -i aisbench_benchmark_v3.0-20251219-master_aarch64_py_310.tar.gz
 #  -w /benchmark \
 #  --ipc=host \
 #  -v ${宿主机数据集路径}:${容器内数据集路径}
-#  ${IMAGE ID}
+#  ${IMAGE ID} \
+#  bash
 
 docker run --name ais_bench_container -it -d --net=host \
  -w /benchmark \
  --ipc=host \
  -v /data/datasets:/datasets \
- 42ec5c9f95ae
+ 42ec5c9f95ae \
+ bash
 ```
 执行`docker ps`可以看到刚才创建的容器正在执行。
 
