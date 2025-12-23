@@ -24,8 +24,22 @@ docker pull ghcr.io/aisbench/aisbench_benchmark:v3.0-20251219-master_aarch64_py_
 wget https://aisbench.obs.cn-north-4.myhuaweicloud.com/images/benchmark/github/aisbench_benchmark_v3.0-20251219-master_aarch64_py_310.tar.gz
 # 从打包文件中导入镜像
 docker load -i aisbench_benchmark_v3.0-20251219-master_aarch64_py_310.tar.gz
-```bash
+```
 
 ## 基于docker 镜像启动docker 容器
+可以参考如下命令启动：
+```bash
+# docker run --name ${你的容器名称} -it -d --net=host \
+#  -w /benchmark \
+#  --ipc=host \
+#  -v ${宿主机数据集路径}:${容器内数据集路径}
 
+docker run --name my_container -it -d --net=host \
+ -w /benchmark \
+ --ipc=host \
+ -v /data/datasets:/datasets
+```
+执行`docker ps`可以看到刚才创建的容器正在执行。
+
+## 进入docker容器中使用AISBench测评工具
 
