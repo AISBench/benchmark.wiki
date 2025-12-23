@@ -9,8 +9,8 @@ AISBench测评工具的docker 镜像随[release](https://github.com/AISBench/ben
 
 | name | arch | python version|offline resources|
 | ---- | ---- | ---- | ---- |
-|[v3.0-20251219-master_aarch64_py_310](https://github.com/orgs/AISBench/packages/container/aisbench_benchmark/617336188?tag=v3.0-20251219-master_aarch64_py_310)|aarch64|3.10| http://aisbench.obs.cn-north-4.myhuaweicloud.com/images/benchmark/github/aisbench_benchmark_v3.0-20251219-master_aarch64_py_310.tar.gz |
-|[v3.0-20251219-master_x86_64_py_310](https://github.com/orgs/AISBench/packages/container/aisbench_benchmark/617383194?tag=v3.0-20251219-master_x86_64_py_310)|x86_64|3.10| http://aisbench.obs.cn-north-4.myhuaweicloud.com/images/benchmark/github/ais_bench_benchmark_image_v3.0-20251219-master_x86_64_py_310.tar.gz |
+|[v3.0-20251219-master_aarch64_py_310](https://github.com/orgs/AISBench/packages/container/aisbench_benchmark/617336188?tag=v3.0-20251219-master_aarch64_py_310)|aarch64|3.10| https://aisbench.obs.cn-north-4.myhuaweicloud.com/images/benchmark/github/aisbench_benchmark_v3.0-20251219-master_aarch64_py_310.tar.gz |
+|[v3.0-20251219-master_x86_64_py_310](https://github.com/orgs/AISBench/packages/container/aisbench_benchmark/617383194?tag=v3.0-20251219-master_x86_64_py_310)|x86_64|3.10| https://aisbench.obs.cn-north-4.myhuaweicloud.com/images/benchmark/github/ais_bench_benchmark_image_v3.0-20251219-master_x86_64_py_310.tar.gz |
 
 以tag为`v3.0-20251219-master_aarch64_py_310`的docker 镜像获取主要有两种方式;
 1. docker pull 命令拉取
@@ -20,6 +20,12 @@ docker pull ghcr.io/aisbench/aisbench_benchmark:v3.0-20251219-master_aarch64_py_
 
 2. 从镜像打包文件中导入
 ```bash
-wget 
+# 下载docker镜像打包文件aisbench_benchmark_v3.0-20251219-master_aarch64_py_310.tar.gz
+wget https://aisbench.obs.cn-north-4.myhuaweicloud.com/images/benchmark/github/aisbench_benchmark_v3.0-20251219-master_aarch64_py_310.tar.gz
+# 从打包文件中导入镜像
+docker load -i aisbench_benchmark_v3.0-20251219-master_aarch64_py_310.tar.gz
 ```bash
+
+## 基于docker 镜像启动docker 容器
+
 
