@@ -34,7 +34,7 @@ docker load -i aisbench_benchmark_v3.0-20251219-master_aarch64_py_310.tar.gz
 #  --ipc=host \
 #  -v ${宿主机数据集路径}:${容器内数据集路径}
 
-docker run --name my_container -it -d --net=host \
+docker run --name ais_bench_container -it -d --net=host \
  -w /benchmark \
  --ipc=host \
  -v /data/datasets:/datasets
@@ -42,4 +42,18 @@ docker run --name my_container -it -d --net=host \
 执行`docker ps`可以看到刚才创建的容器正在执行。
 
 ## 进入docker容器中使用AISBench测评工具
+执行命令
+```bash
+# docker exec -it ${你的容器名称} /bin/bash
+docker exec -it ais_bench__container /bin/bash
+```
+进入容器后，需要在`/benchmark/ais_bench/datasets`内建立软链接，链接到`/datasets`内（物理机上存放所有数据集的文件夹`/data/datasets`）的数据集，可以执行如下命令达成：
+```bash
+# 批量创建软链接（/datasets 下的所有文件/目录）
+for dir in /datasets/*; do name=$(basename "$dir"); ln -s "$dir" "/benchmark/ais_bench/datasets/$name"; done
+```
 
+进入 /benchmark，执行如下命令验证AISBench评测工具可用:
+```
+ais_bench --models vllm_api_stream_chat --datasets synthetic_gen_string --search
+```
