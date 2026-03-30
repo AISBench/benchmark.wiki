@@ -1,6 +1,7 @@
 # Wiki Guidance
 ## Release Note
 - [v3.0-20251219-master](https://github.com/AISBench/benchmark/wiki/Release-Note:-v3.0%E2%80%9020251219%E2%80%90master)
+- [v3.1-20260330-master](https://github.com/AISBench/benchmark/wiki/Release-Note:-v3.1%E2%80%9020260330%E2%80%90master)
 
 ## Others
 - [AISBench Docker Images Guidance](AISBench-Docker-Images-Guidance)
