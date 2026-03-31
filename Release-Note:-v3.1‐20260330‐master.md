@@ -61,6 +61,10 @@
 
 ## 📚 Documentation Updates
 
+- **Documentation**: The documentation domain has been changed. The release of the first official version marks the formal migration of AISBench development to GitHub.
+The domain https://ais-bench-benchmark.readthedocs.io will be used for GitHub documentation (the old Gitee documentation is replaced by https://ais-bench-benchmark-old.readthedocs.io/).
+The original GitHub documentation domain https://ais-bench-benchmark-rf.readthedocs.io will be updated synchronously, while all README files on the GitHub homepage have been replaced with the new domain https://ais-bench-benchmark.readthedocs.io ([#225](https://github.com/AISBench/benchmark/pull/225)).
+
 - **Documentation**: Added comprehensive docs for judge evaluate and GEdit extend benchmark, including setup and usage guides. ([#170](https://github.com/AISBench/benchmark/pull/170), [#168](https://github.com/AISBench/benchmark/pull/168))
 - **Documentation**: Fixed docs about GEdit-Bench and judge models to ensure accurate usage instructions. ([#204](https://github.com/AISBench/benchmark/pull/204))
 - **Documentation**: Improved FAQ, adding tiktoken error issues that may occur in needle-bench evaluation with troubleshooting steps. ([#215](https://github.com/AISBench/benchmark/pull/215))
@@ -159,6 +163,7 @@
 ---
 
 ## 📚 文档更新
+- **文档**：文档域名变更，第一个正式release版本发布意味着AISBench正式在github演进，https://ais-bench-benchmark.readthedocs.io 文档域名将用于承载github的文档（旧版gitee使用 https://ais-bench-benchmark-old.readthedocs.io/替代）；github原文档域名https://ais-bench-benchmark-rf.readthedocs.io同步更新，但是github主页的README均替换成了新域名 https://ais-bench-benchmark.readthedocs.io （[#225]((https://github.com/AISBench/benchmark/pull/225))）
 
 - **文档**：添加裁判评估和GEdit扩展基准的综合文档，包括设置和使用指南。（[#170](https://github.com/AISBench/benchmark/pull/170), [#168](https://github.com/AISBench/benchmark/pull/168)）
 - **文档**：修复GEdit-Bench和裁判模型的文档，确保使用说明的准确性。（[#204](https://github.com/AISBench/benchmark/pull/204)）
