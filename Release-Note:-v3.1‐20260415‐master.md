@@ -1,4 +1,4 @@
-# Release Note: v3.2-20260415-master
+# Release Note: v3.1-20260415-master
 
 ## 🌟 Highlights
 
@@ -24,7 +24,7 @@
 ## 🔄 CI/CD Optimizations
 - **CI/CD**: Optimized image build process, reduced image size to 30% of the original.
 
-# 发布说明：v3.2-20260415-master
+# 发布说明：v3.1-20260415-master
 
 ## 🌟 亮点
 
