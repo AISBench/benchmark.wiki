@@ -1,0 +1,3 @@
+|tag|ghcr|obs package|
+| ---- | ---- | ---- |
+| [v3.1-20260912-master](https://github.com/AISBench/benchmark/releases/tag/v3.1-20260912-master) | `docker pull ghcr.io/aisbench/agent-runtime:v3.1-20260912-master-ubuntu24.04-py312` | [x86_64](https://aisbench.obs.cn-north-4.myhuaweicloud.com/images/agent_time/ais_bench_agent_runtime_image_v3.1-20260912-master-ubuntu24.04-py312-x86_64.tar.gz) <br> [aarch64](https://aisbench.obs.cn-north-4.myhuaweicloud.com/images/agent_time/ais_bench_agent_runtime_image_v3.1-20260912-master-ubuntu24.04-py312-aarch64.tar.gz) |
